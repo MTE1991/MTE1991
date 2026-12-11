@@ -32,7 +32,5 @@
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 ![Fedora](https://img.shields.io/badge/Fedora-294172?style=flat-square&logo=fedora&logoColor=white)
 
-## Statistics
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=MTE1991&show_icons=true&locale=en&layout=compact" alt="MTE1991" /></p>
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=MTE1991&show_icons=true&locale=en" alt="MTE1991" /></p>
-<p><img align="left" src="https://github-readme-streak-stats.herokuapp.com/?user=MTE1991&" alt="MTE1991" /></p>
+## GitHub activity summary
+<p><img src="https://github-readme-streak-stats.herokuapp.com/?user=MTE1991&" alt="MTE1991" /></p>
